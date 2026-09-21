@@ -20,6 +20,16 @@ Civic and public-service verification routes users to eCitizen and official gove
 ## Trust model
 The MVP uses curated official-source data for a deterministic demo. Production architecture should replace this with live retrieval, source allowlisting, timestamps, evidence extraction, provenance, and an explicit status model: `verified`, `contradicted`, `insufficient evidence`, or `source unavailable`.
 
+## 📱 Product Preview
+
+### Home
+
+![RightRoute Home](screenshots/home.png)
+
+### Trust & Action
+
+![RightRoute Result](screenshots/result.png)
+
 ## Constraints considered
 - **Trust:** official domains, source display, last-checked timestamp, uncertainty, and an explicit demo-snapshot boundary.
 - **Low bandwidth:** lightweight UI and no media-heavy flows.
